@@ -1,6 +1,6 @@
 ## Creating your application
 
-1. Access the [Discord developers' portal](https://discord.com/developers) using your account.
+1. Access the [Discord developers' portal](https://discord.com/developers) using your Discord account.
 2. Click `New Application`
 3. Set a name for your bot and agree to the ToS.
 
