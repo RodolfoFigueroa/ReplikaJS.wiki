@@ -46,4 +46,8 @@ Finally, run the application:
 npm start
 ```
 
-If you configured everything correctly, you should see a success message.
+If you configured everything correctly, you should see:
+
+```
+Ready! Logged in as <your application name>, <your application ID>
+```
