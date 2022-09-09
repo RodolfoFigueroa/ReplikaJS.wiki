@@ -7,7 +7,7 @@ DATABASE_URL=<Your postgres database's URL>
 TOKEN=<Your bot's token>
 ```
 
-If you are hosting the database locally on the default postgres port (`5432`), the URL `YourUserName:YourPassword@YourHostname:5432/YourDatabaseName` should work.
+If you are hosting the database locally on the default postgres port (`5432`), the URL `postgresql://YourUserName:YourPassword@YourHostname:5432/YourDatabaseName` should work.
 
 ## Database
 
