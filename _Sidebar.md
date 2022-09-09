@@ -1,4 +1,4 @@
-# Installation
+## Installation
 
 * Deploy to Heroku
 * Manually
