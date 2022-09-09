@@ -1,0 +1,1 @@
+You can either deploy the repository automatically with Heroku, or locally.
