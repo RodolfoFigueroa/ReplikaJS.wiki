@@ -2,9 +2,9 @@
 
 Create a file named `.env` in the root folder of the application with the following format:
 ```
-CLIENT_ID=<Your application's client ID>
-DATABASE_URL=<Your postgres database's URL>
-TOKEN=<Your bot's token>
+CLIENT_ID="<Your application's client ID>"
+DATABASE_URL="<Your postgres database's URL>"
+TOKEN="<Your bot's token>"
 ```
 
 If you are hosting the database locally on the default postgres port (`5432`), the URL `postgresql://YourUserName:YourPassword@localhost:5432/YourDatabaseName` should work.
