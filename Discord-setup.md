@@ -18,8 +18,8 @@
 ## Generating the invite link
 1. Go to the `OAuth2` tab.
 2. Under `Default Authorization Link` select `In-app Authorization`.
-3. Check `scopes` and `applications.commands`.
-4. Select the following checkboxes:
+3. Select the `scopes` and `applications.commands` checkboxes.
+4. Select the following permissions:
     * General permissions
         * Change nickname
         * Read messages/view channels
