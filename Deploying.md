@@ -1,1 +1,1 @@
-You can either deploy the repository automatically with Heroku, or locally.
+You can either deploy the repository [automatically with Heroku](https://github.com/RodolfoFigueroa/ReplikaJS/wiki/Deploy-to-Heroku), or [locally](https://github.com/RodolfoFigueroa/ReplikaJS/wiki/Deploy-manually).
