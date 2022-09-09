@@ -1,3 +1,5 @@
+## Usage
+
 ## Installation
 
 1. [Discord setup](https://github.com/RodolfoFigueroa/ReplikaJS/wiki/Discord-setup)
