@@ -1,1 +1,0 @@
-You can deploy the bot either as a Heroku instance or manually.
