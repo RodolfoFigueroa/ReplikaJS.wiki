@@ -1,6 +1,17 @@
+## Environment variables
+
+Create a file named `.env` in the root folder of the application with the following format:
+```
+CLIENT_ID=<Your application's client ID>
+DATABASE_URL=<Your postgres database's URL>
+TOKEN=<Your bot's token>
+```
+
+If you are hosting the database locally on the default postgres port (`5432`), the URL `YourUserName:YourPassword@YourHostname:5432/YourDatabaseName` should work.
+
 ## Database
 
-You'll need a PostgreSQL database with the following schema:
+You'll need a PostgreSQL database, with a single table named `settings`, with the following schema:
 
 ```
 TABLE settings
@@ -16,12 +27,23 @@ name           VARCHAR(64),
 avatar         TEXT,
 prefix         SMALLINT DEFAULT 0
 ```
-Contained in the `database/` directory there's a utility script for creating said database. Beware this will delete the existing table!
+Contained in the `database/` directory there's a utility script for creating said table, on the URL set in `.env`. Beware this will delete the existing table!
 
-## Environment variables
+## Running your bot
+To run the bot, you need [NodeJS](https://nodejs.org/en/download/). 
 
-The following environment variables are required:
+First, navigate to your project's root directory. 
 
-* `CLIENT_ID`: Your bot's client ID.
-* `DATABASE_URL`: The URL of your PostgreSQL database.
-* `TOKEN`: Your discord bot's token.
+Then install the required packages:
+
+```
+npm install
+```
+
+Finally, run the application:
+
+```
+npm start
+```
+
+If you configured everything correctly, you should see a success message.
