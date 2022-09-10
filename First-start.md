@@ -1,1 +1,1 @@
-After [inviting your bot](https://github.com/RodolfoFigueroa/ReplikaJS/wiki/Inviting-your-bot), run `/register` and follow the instructions on-screen.
+After [inviting your bot](https://github.com/RodolfoFigueroa/ReplikaJS/wiki/Inviting-your-bot), type `/register` in the dialog box and follow the instructions on-screen.
