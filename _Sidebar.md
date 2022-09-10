@@ -1,5 +1,9 @@
 ## Usage
 
+### First start
+
+After [inviting your bot](https://github.com/RodolfoFigueroa/ReplikaJS/wiki/Inviting-your-bot), run `/register` and follow the instructions on-screen.
+
 ## Installation
 
 1. [Discord setup](https://github.com/RodolfoFigueroa/ReplikaJS/wiki/Discord-setup)
