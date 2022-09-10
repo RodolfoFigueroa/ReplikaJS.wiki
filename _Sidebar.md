@@ -1,6 +1,6 @@
 ## Usage
 
-### [First start]()
+### [First start](https://github.com/RodolfoFigueroa/ReplikaJS/wiki/First-start)
 
 ## Installation
 
